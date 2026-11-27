@@ -1,0 +1,38 @@
+
+# Data manipulation and acquisition
+numpy
+pandas
+scipy
+duckdb
+pyarrow
+requests
+
+# Visualization
+matplotlib
+seaborn
+mplfinance
+
+# Financial calendar and signal processing
+pandas-market-calendars
+PyWavelets
+
+# Machine learning
+scikit-learn
+joblib
+
+# Deep learning: CNN-LSTM
+tensorflow
+keras
+
+# NLP: FinBERT
+torch>=2.6
+transformers>=4.48,<5
+huggingface-hub
+safetensors
+
+# Notebooks, utilities and testing
+jupyter
+ipykernel
+tqdm
+psutil
+pytest
