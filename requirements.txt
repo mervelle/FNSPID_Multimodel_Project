@@ -36,3 +36,5 @@ ipykernel
 tqdm
 psutil
 pytest
+
+yfinance
