@@ -38,4 +38,4 @@ Commencer par les notebooks 01–03 en local, utiliser Colab pour FinBERT (04), 
 
 La sélection de 10E retient une variante LSTM multimodale sur 2021. En 2022, elle ne dépasse pas la référence Zero Return en RMSE. Le test final 2023 n'est pas évalué dans les notebooks présents.
 
-Projet réalisé à l'ENSA Béni Mellal — contribution CNN–LSTM multibranche : **Tohani Marwa**.
+Projet réalisé à l'ENSA Béni Mellal — contribution CNN–LSTM multibranche.
