@@ -4,6 +4,14 @@ Projet académique de deep learning appliqué à la prévision des rendements bo
 
 **Problématique :** les actualités financières permettent-elles d'améliorer la prévision des rendements par rapport aux seules données de marché ?
 
+## Démonstration vidéo
+
+[![Voir la présentation vidéo du projet FNSPID — 56 secondes](docs/media/FNSPID_Projet_preview.jpg)](docs/media/FNSPID_Projet_56s.mp4)
+
+**[Regarder la vidéo (56 s, MP4)](docs/media/FNSPID_Projet_56s.mp4)** · [Télécharger](https://raw.githubusercontent.com/mervelle/FNSPID_Multimodel_Project/main/docs/media/FNSPID_Projet_56s.mp4)
+
+La vidéo présente la problématique, les données, les représentations DWT/Hurst et FinBERT, le CNN–LSTM multibranche ainsi que les résultats de l’étude d’ablation.
+
 ## Approche
 
 - **Données :** prix historiques Yahoo Finance et titres d'actualité FNSPID ; INTC, AMD, MU et QCOM (NVDA en analyse exploratoire).
